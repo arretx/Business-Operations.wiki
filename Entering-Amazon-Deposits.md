@@ -1,6 +1,6 @@
 All Amazon sales accumulate in the Seller Central account.  If the balance is positive, a deposit is made into the business checking account to zero it out.  If the balance is negative, a charge is applied to the business checking account.
 
-## Entering Deposits
+## Creating a Sale for Deposits
 
 ### Verify Deposit Amount
 
