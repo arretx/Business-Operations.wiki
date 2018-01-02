@@ -27,3 +27,10 @@ We don't inventory Amazon items in Quickbooks.  We keep track of the inventory o
 1.  Return to the Banking Tab in Quickbooks.
 2.  Find the deposit that was downloaded from the bank.  It should now have a green **MATCH** in the Category Or Match column.  If it doesn't, you screwed up.
 3.  Click the Match link on the right.
+
+## Negative Deposits (Charges)
+
+1.  Select the transaction in Banking.
+2.  Set the Class to SIFY.
+3.  Change the Category to Amazon Income.  This will place a negative entry on the income category / account.
+4.  Save
